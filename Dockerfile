@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL maintainer="Maximilian Hippler <hello@maximilian.dev>"
 
