@@ -3,7 +3,7 @@ FROM alpine:3.25
 LABEL maintainer="Maximilian Hippler <hello@maximilian.dev>"
 
 # renovate: datasource=docker depName=library/nginx versioning=semver
-ENV NGINX_VERSION=1.31.10
+ENV NGINX_VERSION=1.31.11
 
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 WORKDIR /usr/src
